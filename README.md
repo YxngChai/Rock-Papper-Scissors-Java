@@ -11,15 +11,6 @@ A simple console-based Rock-Paper-Scissors game written in Java. Play against th
 - Replay option (Y/N)
 - Handles invalid inputs gracefully
 
----
-
-## How to Run
-
-1. **Clone the repository** (if on GitHub):
-   ```bash
-   git clone https://github.com/username/rock-paper-scissors-java.git
-   cd rock-paper-scissors-java
-   ```
 
 
 ### Gameplay
